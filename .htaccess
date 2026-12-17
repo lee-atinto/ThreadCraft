@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex studio.php
+RewriteEngine On
+RewriteRule ^api(?:/.*)?$ api.php [QSA,L]
+RewriteRule ^index\.(?:html|php)$ studio.php [L]
+RewriteRule ^customer\.html$ customer.php [L]
+RewriteRule ^(?:\.threadcraft-data|data|\.git)(?:/|$) - [F,L,NC]

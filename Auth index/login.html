@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreadCraft - Login</title>
+    <link rel="stylesheet" href="../css/auth.css?v=ui-cleanup-2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="auth-container">
+        <div class="promo-panel">
+            <img src="../image/leftimage.png" alt="ThreadCraft Design Studio Showcase">
+        </div>
+
+        <div class="form-panel">
+            <a href="../index.php" class="back-btn">← Back</a>
+
+            <div class="brand">
+                <img src="../image/ThreadCraft (Logo).svg" alt="ThreadCraft Logo">
+            </div>
+
+            <div class="form-content">
+                <noscript><div class="noscript-notice" role="status">JavaScript is required to log in. Enable JavaScript and reload this page.</div></noscript>
+                <h2>Welcome Back</h2>
+                <p class="subtitle">Please login to your account to save and manage your apparel designs</p>
+                <div id="auth-message" class="auth-message" role="status" aria-live="polite"></div>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="input-group password-input">
+                        <label for="password">Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                            <button type="button" class="password-toggle" data-password-toggle aria-controls="password" aria-label="Show password" title="Show password" aria-pressed="false" data-show-src="../image/eye.png" data-hide-src="../image/hidden.png">
+                                <img src="../image/eye.png" alt="" aria-hidden="true">
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="login-btn">Login</button>
+                </form>
+
+                <p class="account-text">Don't have an account? <a href="signup.html">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="../script/auth.js?v=ui-cleanup-2"></script>
+</html>

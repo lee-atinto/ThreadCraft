@@ -1,0 +1,5 @@
+/node_modules/
+/.threadcraft-data/*
+!/.threadcraft-data/uploads/
+/.threadcraft-data/uploads/*
+!/.threadcraft-data/uploads/.htaccess
